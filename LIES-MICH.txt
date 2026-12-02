@@ -1,0 +1,5 @@
+Lesecafe - Dateien zum Hochladen
+
+1. Diese Zip entpacken.
+2. ALLE Dateien in diesem Ordner (index.html, app.js, ...) direkt ins GitHub-Repository hochladen - nicht den Ordner selbst. index.html muss ganz oben im Repository liegen.
+3. Netlify: Repository verbinden. Build command leer lassen, Publish directory: . (Punkt) oder leer.

@@ -1,0 +1,11 @@
+# Statische Seite, kein Build nötig
+[build]
+  publish = "."
+
+# Keine Sensoren nötig: Mikrofon, Kamera und Standort sperren
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Permissions-Policy = "microphone=(), camera=(), geolocation=()"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "no-referrer"

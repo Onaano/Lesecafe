@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#17656A">
+<title>Lesecafé</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="announce" class="sr" role="status" aria-live="polite"></div>
+
+<main id="start" class="view" aria-label="Startseite"></main>
+<main id="game" class="view" hidden></main>
+<div id="shop" class="overlay" hidden></div>
+<div id="settings" class="overlay" hidden></div>
+<div id="confirm" class="overlay" hidden></div>
+<noscript><p style="padding:20px;font:18px sans-serif">Das Lesecafé braucht JavaScript.</p></noscript>
+
+<script src="data.js"></script>
+<script src="pools.js"></script>
+<script src="logic.js"></script>
+<script src="art.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
